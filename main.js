@@ -1,5 +1,6 @@
-const arr = [1, 2, 3, 4, 5];
-const min = Math.min(...arr);
-const max = Math.max(...arr);
-console.log('最小値', min);
-console.log('最大値', max);
+// 1～6のさいころを一回降って結果を返す関数
+function rollDice() {
+  return Math.floor(Math.random() * 6) + 1;
+}
+
+consoloe.log('さいころの目は' + rollDice());
